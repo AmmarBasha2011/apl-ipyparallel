@@ -3,7 +3,7 @@
  "package": "ipyparallel",
  "version": "1.0.0",
  "title": "مكتبة ipyparallel للغة APL",
- "description": "مكتبة ipyparallel للغة APL. كلمات عربية للغة APL تلف حزمة ipyparallel.",
+ "description": "حوسبة متوازية تفاعلية مع IPython بأسماء عربية: إدارة التطبيقات ومجلدات العمل.",
  "entry": "ipyparallel_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
